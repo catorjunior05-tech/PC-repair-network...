@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Displey Flex</title>
+    <style>
+        body{
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+         .navbar{
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               background: rgb(84, 45, 158);
+               padding: 10px 30px;
+               gap: 50px;
+			   margin: auto;
+         }
+         .logo img{
+                width: 100px;
+                height: 100px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 2px solid rgb(110, 19, 19);
+				transform: rotate(5deg);
+				cursor: pointer;
+				transition-duration: 0s;
+         }
+		  .logo img:hover{
+			 transform: scale(1.1)rotate(90deg);
+		  }
+         .menue{
+             list-style: none;
+             display: flex;
+             gap: 20px;
+         }
+         .menue a{
+
+             text-decoration: none;
+             color: white;
+             font-size: 20px;
+         }
+         .menue a:hover{
+            color: rgb(176, 219, 20);
+         }
+           
+		/* thats area hero */
+        .hero{
+			height:100vh;
+			background-image: url(web3.jpg);
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			object-fit: cover;
+			
+
+		}
+		.content{
+			text-align: center;
+			color: #f4f4f4f4;
+			background:rgba(0, 0, 0, 0.5);
+			padding: 20px;
+			border: 8px solid transparent;
+			border-radius: 10px;
+			
+		}
+		.content:hover{
+                   transform: scale(1.1)rotate(20deg);
+		}
+		.hero span{
+			color: #25e613e8;
+	
+		}
+		.services h2{
+			 text-align: center;
+			 color: blue;
+			 font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+		}
+		.cards{
+			display: flex;
+			justify-content: center;
+			align-items: stretch;
+			gap: 30px;
+			flex-wrap: wrap;
+			
+		}
+		.card{
+			width: 250px;
+			text-align: center;
+			border: 1px solid white;
+			border-radius: 15px;
+			padding: 15px;
+			background: #e1dde7;
+			align-content: center;
+		}
+		.card img{
+			  width: 100%;
+			  border-radius: 15px;
+		}
+		
+	    
+	
+
+    </style>
+</head>
+<body>
+      <nav class="navbar">
+        <div class="logo">
+             <img src="logo.JPG" alt="logo">
+        </div>
+        
+        <div class="menue">
+          <li><a href="#">Home</a></li>
+           <li><a href="#">News</a></li>
+           <li><a href="#">contact</a></li>
+           <li><a href="#">About</a></li>
+        </div>
+      </nav>
+       <!....thats background...>
+	    <section class="hero">
+            <div class="content">
+				<h1>
+					Welcome <span>to my web page</span>
+				</h1>
+				<p>
+					we are learning in <span class="OCONOR">Power Academie</span>
+				</p>
+
+			</div>
+		</section> 
+		<section class="services">
+			  <h2>Services we offer</h2>
+
+			  <div class="cards">
+				  <div class="card">
+                    <img src="https://www.betterteam.com/images/web-developer-job-description-6494x4331-2020128.jpeg?crop=4:3,smart&width=1200&dpr=2&format=pjpg&auto=webp&quality=85" alt="pc">
+					 <h3>Web Developer</h3>
+					 <p>Verified reviews, client ratings, project costs. Find top Website Developers on Clutch.</p>
+				  </div>
+				  <div class="card">
+                    <img src="https://www.nimbletechnocrats.com/wp-content/uploads/2022/12/Web-designer-scaled-1.jpg.optimal.jpg.webp" alt="pc">
+					 <h3>Web Design</h3>
+					 <p>Verified reviews, client ratings, project costs. Find top Website Developers on Clutch.</p>
+				  </div>
+				  <div class="card">
+                    <img src="https://www.workbc.ca/sites/default/files/styles/hero_image/public/NTI5NzE_yO9RrR6SnCrwhNbe-2173-NOC.jpg?itok=IndrtD3C" alt="pc">
+					 <h3>Programing</h3>
+					 <p>Verified reviews, client ratings, project costs. Find top Website Developers on Clutch.</p>
+				  </div>
+				    <div class="card">
+                    <img src="https://media.licdn.com/dms/image/v2/D5612AQEP47QLJu3X-w/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1676458393269?e=2147483647&v=beta&t=FSTrGLjM-9cYrXJGVXbCou0JP2FCUw6J5lOJkYKFrCA" alt="pc">
+					 <h3>Database programming</h3>
+					 <p>Verified reviews, client ratings, project costs. Find top Website Developers on Clutch.</p>
+				  </div>
+
+			  </div>
+
+		</section>
+</body>
+</html>
